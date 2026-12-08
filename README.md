@@ -19,8 +19,7 @@ Open `index.html` in a browser, or view the GitHub Pages preview.
 13. Footer
 
 ## Content and assets
-All product names, prices, notes and copy come from lionneofficial.com. Images and logos load from the client's
-own hosting (static.wixstatic.com and lionneofficial.com). For production, copy them into this repo.
+All product names, prices, notes and copy come from lionneofficial.com. Photos and the gold brand mark were supplied by the client and live in `img/`.
 
 Fonts: Gloock (display) and Hanken Grotesk (text), from Google Fonts.
 Respects `prefers-reduced-motion`.

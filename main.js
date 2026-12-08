@@ -21,9 +21,9 @@
 
   /* ---------- Bag ---------- */
   const IMG = {
-    green: 'https://static.wixstatic.com/media/eb3689_876641938b374ce3ad74d7a0a3936c2c~mv2.jpg',
-    white: 'https://static.wixstatic.com/media/eb3689_2238af36de584433b8cdcd5014d89f0e~mv2.jpg',
-    blue:  'https://static.wixstatic.com/media/eb3689_2e10aa8e14314d809cd146c8ef2324d9~mv2.jpg'
+    green: 'img/green-legacy.jpg',
+    white: 'img/white-veil.jpg',
+    blue:  'img/blue-noir.jpg'
   };
   const bag = new Map(); // id -> {name, price, qty}
   const bagEl = $('[data-bag]'), scrim = $('.bag-scrim'), itemsEl = $('[data-bag-items]');

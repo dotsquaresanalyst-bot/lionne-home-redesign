@@ -305,7 +305,7 @@ p{margin:0;text-wrap:pretty}
 /* ---------- Footer ---------- */
 .footer{padding-top:clamp(64px,8vw,110px);overflow:hidden}
 .footer-top{display:grid;grid-template-columns:2fr 1fr 1fr;gap:var(--gap)}
-.footer-brand img{width:64px;height:auto}
+.footer-brand img{width:120px;height:auto}
 .footer-motto{font-family:var(--f-display);font-size:1.6rem;margin-top:18px}
 .footer nav{display:flex;flex-direction:column;gap:4px}
 .footer nav h2{font-family:var(--f-body);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
@@ -341,7 +341,20 @@ p{margin:0;text-wrap:pretty}
 .bag-checkout{width:100%}
 
 /* ---------- Responsive ---------- */
+@media (min-width: 981px){
+  .hero-media{left:44%}
+  .hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0%,rgba(14,13,11,0) 28%)}
+  .hero-media img{object-position:center 45%}
+  .hero-shade{background:linear-gradient(180deg, rgba(14,13,11,.6) 0%, rgba(14,13,11,0) 22%, rgba(14,13,11,0) 62%, rgba(14,13,11,.9) 100%)}
+  .hero-inner{max-width:var(--wrap)}
+}
 @media (max-width: 980px){
+  .hero{justify-content:flex-start;padding-top:76px;min-height:auto}
+  .hero-media{position:relative;inset:auto;height:min(58svh,560px)}
+  .hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,13,11,.35) 0%,rgba(14,13,11,0) 25%,rgba(14,13,11,0) 60%,var(--ink) 100%)}
+  .hero-media img{object-position:center 60%}
+  .hero-shade{display:none}
+  .hero-inner{padding-top:0;margin-top:-48px}
   .nav-left,.nav-right a{display:none}
   .menu-btn{display:grid}
   .header-row{grid-template-columns:auto 1fr auto}
